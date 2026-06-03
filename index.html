@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LG Subscription Agent</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Roboto',sans-serif;
+}
+
+body{
+background:#fff;
+color:#333;
+}
+
+header{
+background:#fff;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 2px 10px rgba(0,0,0,.08);
+position:sticky;
+top:0;
+z-index:100;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#a50034;
+}
+
+nav a{
+text-decoration:none;
+margin-left:25px;
+color:#333;
+font-weight:500;
+}
+
+.hero{
+height:90vh;
+background:url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1600') center center/cover;
+display:flex;
+align-items:center;
+}
+
+.hero-content{
+max-width:600px;
+margin-left:8%;
+background:rgba(255,255,255,.92);
+padding:40px;
+border-radius:15px;
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:20px;
+color:#111;
+}
+
+.hero p{
+font-size:18px;
+line-height:1.6;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+background:#a50034;
+color:white;
+padding:14px 28px;
+border-radius:50px;
+text-decoration:none;
+font-weight:600;
+margin-right:10px;
+}
+
+.products{
+padding:80px 8%;
+}
+
+.section-title{
+font-size:38px;
+text-align:center;
+margin-bottom:50px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+
+.card-content{
+padding:25px;
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+.price{
+color:#a50034;
+font-weight:bold;
+font-size:24px;
+margin-top:15px;
+}
+
+.subscription{
+background:#f8f8f8;
+padding:80px 8%;
+}
+
+.plan{
+background:white;
+padding:35px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.plan-price{
+font-size:40px;
+font-weight:bold;
+color:#a50034;
+margin:20px 0;
+}
+
+.contact{
+padding:80px 8%;
+text-align:center;
+}
+
+.whatsapp{
+background:#25D366;
+}
+
+footer{
+background:#111;
+color:white;
+padding:25px;
+text-align:center;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:32px;
+}
+
+.hero-content{
+margin:20px;
+}
+
+nav{
+display:none;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">LG Subscription</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Products</a>
+<a href="#">Plans</a>
+<a href="#">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+<h1>Authorized LG Subscription Agent</h1>
+
+<p>
+Enjoy the latest LG appliances with affordable monthly subscription plans.
+No large upfront payment required.
+</p>
+
+<a href="#products" class="btn">Explore Products</a>
+
+<a href="https://wa.me/60123456789" class="btn whatsapp">
+WhatsApp Now
+</a>
+</div>
+
+</section>
+
+<section class="products" id="products">
+
+<h2 class="section-title">Featured Products</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?w=900">
+<div class="card-content">
+<h3>LG Smart TV</h3>
+<p>4K UHD Smart TV Subscription</p>
+<div class="price">RM79/month</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?w=900">
+<div class="card-content">
+<h3>LG Refrigerator</h3>
+<p>Energy Saving Inverter Model</p>
+<div class="price">RM89/month</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?w=900">
+<div class="card-content">
+<h3>LG Washer</h3>
+<p>AI Direct Drive Washing Machine</p>
+<div class="price">RM69/month</div>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="subscription">
+
+<h2 class="section-title">Subscription Plan</h2>
+
+<div class="plan">
+<h3>Premium Home Package</h3>
+
+<div class="plan-price">
+From RM199/month
+</div>
+
+<p>
+TV + Refrigerator + Washing Machine
+</p>
+
+<br>
+
+<a href="https://wa.me/60123456789" class="btn">
+Apply Now
+</a>
+
+</div>
+
+</section>
+
+<section class="contact">
+
+<h2 class="section-title">Contact Your LG Agent</h2>
+
+<p>Get personalized recommendations today.</p>
+
+<br><br>
+
+<a href="https://wa.me/60123456789" class="btn whatsapp">
+Chat on WhatsApp
+</a>
+
+</section>
+
+<footer>
+© 2025 LG Subscription Agent
+</footer>
+
+</body>
+</html>
